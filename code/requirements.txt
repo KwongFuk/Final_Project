@@ -1,0 +1,6 @@
+numpy>=1.24
+scipy>=1.10
+scikit-learn>=1.3      # OLS and Ridge baselines, LP reference for LAD
+matplotlib>=3.7
+pandas>=2.0
+statsmodels>=0.14      # Stack Loss dataset
